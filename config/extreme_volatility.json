@@ -1,0 +1,6 @@
+{
+    "tickers": {
+      "extreme": ["BTC", "ETH", "COIN", "GBTC", "MSTR", "HOOD", "SQ", "PYPL",
+      "DOGE", "ADA", "DOT", "LINK", "UNI", "AAVE", "SUSHI"]
+    }
+}

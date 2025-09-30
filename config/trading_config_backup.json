@@ -1,0 +1,36 @@
+{
+  "tickers": {
+    "large_cap": ["AAPL", "MSFT", "GOOGL", "AMZN"],
+    "tech_focus": ["NVDA", "META", "TSLA", "NFLX"],
+    "watchlist": ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA", "NVDA", "META", "NFLX"]
+  },
+  "trading_parameters": {
+    "buy_threshold": 0.02,
+    "sell_threshold": -0.02,
+    "confidence_threshold": 0.6,
+    "max_position_size": 0.1,
+    "stop_loss": 0.05,
+    "take_profit": 0.10
+  },
+  "data_parameters": {
+    "lookback_period": "2y",
+    "update_frequency": "daily",
+    "data_source": "yfinance"
+  },
+  "model_parameters": {
+    "arima": {
+      "max_p": 3,
+      "max_d": 2,
+      "max_q": 3,
+      "seasonal": false
+    },
+    "xgboost": {
+      "n_estimators": 200,
+      "max_depth": 4,
+      "learning_rate": 0.1,
+      "n_lags": 5,
+      "technical_indicators": true
+    }
+  }
+}
+

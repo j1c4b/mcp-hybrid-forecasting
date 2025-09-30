@@ -1,0 +1,12 @@
+{
+  "AAPL": {
+    "ticker": "AAPL",
+    "method": "grid_search",
+    "best_order": [
+      2,
+      0,
+      1
+    ],
+    "best_avg_rmse": 5.902099189005575,
+    "total_iterations": 25,
+    "order_stats": {
